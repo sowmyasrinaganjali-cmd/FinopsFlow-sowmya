@@ -1,0 +1,6 @@
+git add .gitignore
+git add src/
+git add requirements.txt
+git add README.md
+git add data/raw_data/.gitkeep
+git add data/cleaned/.gitkeep

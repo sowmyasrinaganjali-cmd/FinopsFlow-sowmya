@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Large datasets - do not upload actual CSV files
+data/raw_data/*
+data/cleaned/*
+
+# Keep folder structure on GitHub
+!data/raw_data/.gitkeep
+!data/cleaned/.gitkeep
+
+# Database files
+*.duckdb
+*.db
+
+# Ignore only root database storage
+/database/
+
+# VS Code settings
+.vscode/
