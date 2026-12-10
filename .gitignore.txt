@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Large datasets
+data/raw_data/
+data/cleaned/
+
+# Database files
+*.duckdb
+*.db
+
+# VS Code settings
+.vscode/
