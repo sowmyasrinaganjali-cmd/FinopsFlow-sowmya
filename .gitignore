@@ -23,3 +23,19 @@ data/cleaned/*
 
 # VS Code settings
 .vscode/
+# DuckDB database files
+database/*.duckdb
+database/*.wal
+
+# Raw datasets
+data/raw_data/**/*.csv
+
+# Cleaned datasets
+data/cleaned/*.csv
+
+# Parquet files
+data/parquet/*.parquet
+
+# Python cache
+__pycache__/
+*.pycgit 

@@ -1,30 +1,50 @@
 import duckdb
-import os
+from pathlib import Path
 
-# Project directory
-BASE_DIR = os.path.dirname(
-    os.path.dirname(
-        os.path.dirname(os.path.abspath(__file__))
-    )
-)
+# Project root directory
+ROOT = Path(__file__).resolve().parents[2]
 
-# Database location
-DB_PATH = os.path.join(
-    BASE_DIR, "database", "finopsflow.duckdb"
-)
+# Database path
+DB_PATH = ROOT / "database" / "finopsflow.duckdb"
 
-# Cleaned data location
-DATA_DIR = os.path.join(BASE_DIR, "data", "cleaned")
+# Dataset paths
+FOCUS_FILE = ROOT / "data" / "cleaned" / "focus_cleaned.csv"
+APP_FILE = ROOT / "data" / "cleaned" / "app_events_cleaned.csv"
 
-# Connect to database
-con = duckdb.connect(DB_PATH)
+# Connect to DuckDB
+con = duckdb.connect(str(DB_PATH))
 
 print("Connected to FinOpsFlow database!")
 
-# Display cleaned files
-print("\nAvailable cleaned datasets:")
+# Load FOCUS billing data
+con.execute("""
+    CREATE OR REPLACE TABLE focus_billing AS
+    SELECT * FROM read_csv_auto(?)
+""", [str(FOCUS_FILE)])
 
-for file in os.listdir(DATA_DIR):
-    print(file)
+print("FOCUS billing data loaded!")
+
+# Load application events data
+con.execute("""
+    CREATE OR REPLACE TABLE app_events AS
+    SELECT * FROM read_csv_auto(?)
+""", [str(APP_FILE)])
+
+print("Application events data loaded!")
+
+# Display record counts
+print("\nDatabase Record Counts:")
+
+print("FOCUS billing:",
+      con.execute("SELECT COUNT(*) FROM focus_billing").fetchone()[0])
+
+print("Application events:",
+      con.execute("SELECT COUNT(*) FROM app_events").fetchone()[0])
+
+# Display tables
+print("\nAvailable Tables:")
+print(con.execute("SHOW TABLES").fetchall())
 
 con.close()
+
+print("\nData ingestion completed successfully!")
