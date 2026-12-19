@@ -1,0 +1,74 @@
+[0m23:22:48.383009 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED006F100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED2887310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED2887100>]}
+
+
+============================== 23:22:48.393104 | 7040e2bf-4363-4b60-b3a4-a4ec49a79b91 ==============================
+[0m23:22:48.393104 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:22:48.394422 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init finopsflow_dbt', 'log_path': 'logs'}
+[0m23:22:48.573413 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Admin\.dbt
+[0m23:22:48.582046 [debug] [MainThread]: Starter project path: C:\Users\Admin\OneDrive\Desktop\FinopsFlow\.venv\lib\site-packages\dbt\include\starter_project
+[0m23:22:48.673780 [info ] [MainThread]: Setting up your profile.
+[0m23:23:54.996633 [info ] [MainThread]: Profile finopsflow_dbt written to C:\Users\Admin\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m23:23:55.003551 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m23:23:55.005975 [info ] [MainThread]: dbt version: 1.12.8
+[0m23:23:55.007665 [info ] [MainThread]: python version: 3.10.11
+[0m23:23:55.009670 [info ] [MainThread]: python path: C:\Users\Admin\OneDrive\Desktop\FinopsFlow\.venv\Scripts\python.exe
+[0m23:23:55.011756 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m23:23:55.247377 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m23:23:55.249609 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m23:23:55.251888 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\OneDrive\Desktop\FinopsFlow\finopsflow_dbt\dbt_project.yml
+[0m23:23:55.260053 [info ] [MainThread]: adapter type: duckdb
+[0m23:23:55.262044 [info ] [MainThread]: adapter version: 1.11.1
+[0m23:23:55.786210 [info ] [MainThread]: Configuration:
+[0m23:23:55.839874 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:23:55.876450 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:23:55.891069 [info ] [MainThread]: Required dependencies:
+[0m23:23:55.895586 [debug] [MainThread]: Executing "git --help"
+[0m23:23:56.204942 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:23:56.204942 [debug] [MainThread]: STDERR: "b''"
+[0m23:23:56.208001 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:23:56.210210 [info ] [MainThread]: Connection:
+[0m23:23:56.211673 [info ] [MainThread]:   database: dev
+[0m23:23:56.212671 [info ] [MainThread]:   schema: main
+[0m23:23:56.214891 [info ] [MainThread]:   path: dev.duckdb
+[0m23:23:56.216980 [info ] [MainThread]:   config_options: None
+[0m23:23:56.219098 [info ] [MainThread]:   extensions: None
+[0m23:23:56.221271 [info ] [MainThread]:   settings: {}
+[0m23:23:56.224043 [info ] [MainThread]:   external_root: .
+[0m23:23:56.229880 [info ] [MainThread]:   use_credential_provider: None
+[0m23:23:56.233923 [info ] [MainThread]:   attach: None
+[0m23:23:56.235513 [info ] [MainThread]:   filesystems: None
+[0m23:23:56.240608 [info ] [MainThread]:   remote: None
+[0m23:23:56.242629 [info ] [MainThread]:   plugins: None
+[0m23:23:56.244624 [info ] [MainThread]:   disable_transactions: False
+[0m23:23:56.246774 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:23:57.298528 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:23:57.780279 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:23:57.784290 [debug] [MainThread]: On debug: select 1 as id
+[0m23:23:57.785289 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:23:57.835128 [debug] [MainThread]: SQL status: OK in 0.049 seconds
+[0m23:23:57.838280 [debug] [MainThread]: On debug: Close
+[0m23:23:57.839692 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:23:57.850082 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:23:57.853192 [info ] [MainThread]: Your new dbt project "finopsflow_dbt" was created!
+Initialized new project in C:\Users\Admin\OneDrive\Desktop\FinopsFlow\finopsflow_dbt\finopsflow_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:23:57.919941 [debug] [MainThread]: Command `dbt init` succeeded at 23:23:57.919941 after 70.40 seconds
+[0m23:23:57.921974 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:23:57.922969 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED006F100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED2887040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED3AE8370>]}
+[0m23:23:57.925755 [debug] [MainThread]: Flushing usage events
+[0m23:23:59.841511 [debug] [MainThread]: An error was encountered while trying to flush usage events
