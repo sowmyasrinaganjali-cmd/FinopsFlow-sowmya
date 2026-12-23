@@ -5,3 +5,4 @@ sources:
     schema: main
     tables:
       - name: focus_billing
+      - name: app_events
